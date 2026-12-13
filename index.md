@@ -1,11 +1,11 @@
 # Privacybeleid / Privacy policy — Link for Polestar (unofficial)
 
-*Laatst bijgewerkt / Last updated: 4 december 2026*
+*Laatst bijgewerkt / Last updated: 13 december 2026*
 ---
 
 ## Nederlands
 
-**Wie is verantwoordelijk?** [Jouw naam], [jouw e-mailadres]. Link for Polestar is een onofficiële app en niet verbonden aan Polestar.
+**Wie is verantwoordelijk?** [Joey Morra], [joey.morra@gmail.com]. Link for Polestar is een onofficiële app en niet verbonden aan Polestar.
 
 **Wat doet de app?** De app toont de status van je Polestar (accu, locatie, slot, deuren en ramen) op je Wear OS-horloge en laat je commando's sturen (vergrendelen, ontgrendelen, knipperen, toeteren, klimaat).
 
