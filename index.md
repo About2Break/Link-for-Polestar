@@ -5,7 +5,7 @@
 
 ## Nederlands
 
-**Wie is verantwoordelijk?** [Joey Morra], [joey.morra@gmail.com]. Link for Polestar is een onofficiële app en niet verbonden aan Polestar.
+**Wie is verantwoordelijk?** [Joey Morra], [link-for-polestar@protonmail.com]. Link for Polestar is een onofficiële app en niet verbonden aan Polestar.
 
 **Wat doet de app?** De app toont de status van je Polestar (accu, locatie, slot, deuren en ramen) op je Wear OS-horloge en laat je commando's sturen (vergrendelen, ontgrendelen, knipperen, toeteren, klimaat).
 
@@ -27,13 +27,13 @@
 
 **Wijzigingen.** Wijzigingen in dit beleid worden hier gepubliceerd met een nieuwe datum.
 
-**Contact.** [jouw e-mailadres]
+**Contact.** [link-for-polestar@protonmail.com]
 
 ---
 
 ## English
 
-**Who is responsible?** [Your name], [your e-mail]. Link for Polestar is an unofficial app and is not affiliated with Polestar.
+**Who is responsible?** [Joey Morra], [link-for-polestar@protonmail.com]. Link for Polestar is an unofficial app and is not affiliated with Polestar.
 
 **What does the app do?** It shows your Polestar's status (battery, location, lock, doors and windows) on your Wear OS watch and lets you send commands (lock, unlock, flash, horn, climate).
 
@@ -54,4 +54,6 @@
 **Children.** The app is intended for adult car owners.
 
 **Changes.** Changes to this policy will be published here with a new date.
+
+**Contact.** [link-for-polestar@protonmail.com]
 
